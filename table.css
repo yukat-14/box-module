@@ -1,0 +1,48 @@
+/* table,th,td{
+    border: 2px solid black;
+    border-style: dotted ;
+} */
+ /* body{
+    overflow-y: scroll;
+    overflow-x: scroll
+ }
+.box1{
+    position: relative;
+    left: 200px; 
+ }
+ .heading1{
+    position: relative;
+    left: 200px;
+ } */
+/* .images{
+    position: relative;
+    left: 500px;
+    top: 100px;
+
+ } */
+ img{
+    height: 100px;
+    width: 100px;
+ }
+.heading1{
+   /* position: absolute; */
+   position: fixed;
+   left:300px;
+}
+.heading2{
+   position: absolute;
+   right: 200px;
+}
+.heading3{
+   position: absolute;
+   left: 200px;
+}
+.images{
+   position: absolute;
+   left: 200px;
+   /* width: 150px; */
+}
+div{
+   position: sticky;
+   top: 200px;
+}
